@@ -81,7 +81,7 @@ lib/x/y/z2.cpp:
 
 The parser divides the YAML into objects by the `object/name.cpp:` lines,
 then each of the object sections is parsed in parallel. Therefore, each object name must be
-on its own line, followed by a `;`, followed by lines containing valid YAML that is an object
+on its own line, followed by a `:`, followed by lines containing valid YAML that is an object
 (mapping) containing `text`, `data` and `bss` keys. The content of those sections can be any
 format as far as the parser is concerned.
 
